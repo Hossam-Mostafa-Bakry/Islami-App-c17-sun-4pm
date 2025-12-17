@@ -12,6 +12,7 @@ class QuranView extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       decoration: BoxDecoration(
+        color: Colors.black,
         image: DecorationImage(
           image: Assets.images.quranBackgroundImg.provider(),
           fit: BoxFit.cover,
